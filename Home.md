@@ -39,8 +39,8 @@ When installed for development, via Composer requires:
 * inpsyde/php-coding-standards
 
 ## Documentation
-1. [How to use](https://github.com/media-store-net/WpOptionsManager/wiki/How-to-use)
-2. ...
+1. [First Steps](https://github.com/media-store-net/WpOptionsManager/wiki/How-to-use)
+2. [Use in Forms](https://github.com/media-store-net/WpOptionsManager/wiki/Use-in-Forms)
 3. ...
 4. ...
 
