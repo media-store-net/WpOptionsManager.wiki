@@ -62,3 +62,12 @@
 
 ### Output
 `string(16) "My changed Title"`
+
+## Remove Options by delete the Plugin/Theme
+
+`$optionsManager->deleteOptions();`
+
+`var_dump(get_option('my_plugin_options'));`
+
+### Output 
+`false` because the optiions array is deleted now.
