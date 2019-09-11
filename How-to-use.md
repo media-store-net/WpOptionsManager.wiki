@@ -30,7 +30,7 @@
 ### Output
 `array(6) { ["version"]=> string(3) "1.0" ["dbVersion"]=> string(3) "1.1" ["title"]=> string(15) "My first Plugin" ["radioInput"]=> string(2) "on" ["selectColor"]=> string(3) "red" ["selectFont"]=> string(5) "Arial" }`
 
-## Read one key of Array
+## Read and change one key of Array
 `$version = $optionsManager->getByName('version');`
 
 `$version = '1.1';`
