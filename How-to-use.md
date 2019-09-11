@@ -22,3 +22,43 @@
 `$optionsManager->init('my_plugin_options', 'my_plugin_group', $defaults);`
 
 !!! This create a new entry in the default **'wp_options'** table with the name **"my_plugin_options"** !!!
+!!! By Default is this a serialized String of all the **$defaults** Array !!!
+
+## Read the Array
+`$optionsArray = $optionsManager->getOptions();
+ var_dump($optionsArray);`
+### Output
+`array(6) { ["version"]=> string(3) "1.0" ["dbVersion"]=> string(3) "1.1" ["title"]=> string(15) "My first Plugin" ["radioInput"]=> string(2) "on" ["selectColor"]=> string(3) "red" ["selectFont"]=> string(5) "Arial" }`
+
+## Read one key of Array
+`$version = $optionsManager->getByName('version');`
+
+`$version = '1.1';`
+
+`$optionsManager->saveByName('version', $version);`
+
+`var_dump($optionsManager->getByName('version'));`
+
+### Output
+
+`string(3) "1.1"`
+
+## Write a key
+
+`$optionsManager->saveByName('dbVersion', '1.2');`
+
+`var_dump($optionsManager->getByName('dbVersion'));`
+
+### Output
+`string(3) "1.2"`
+
+## Change a key value in Array and save all
+
+`$optionsArray['title'] = 'My changed Title';`
+
+`$optionsManager->saveAll($optionsArray);`
+
+`var_dump($optionsManager->getByName('title'));`
+
+### Output
+`string(16) "My changed Title"`
