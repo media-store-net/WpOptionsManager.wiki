@@ -24,6 +24,13 @@
 !!! This create a new entry in the default **'wp_options'** table with the name **"my_plugin_options"** !!!
 !!! By Default is this a serialized String of all the **$defaults** Array !!!
 
+When you want store the data as a json string, you have to set the mode to json.
+
+`$optionsManager->setMode('json');`
+`$optionsManager->init('my_plugin_options', 'my_plugin_group', $defaults);`
+
+Now the Array will be stored as a json string in the wp_options table.
+
 ## Read the Array
 `$optionsArray = $optionsManager->getOptions();
  var_dump($optionsArray);`
